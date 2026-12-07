@@ -1,10 +1,10 @@
 {
-    "version": "9.9.37.54395",
+    "version": "9.9.38.55173",
     "description": "聊天: QQ",
     "homepage": "https://im.qq.com/pcqq/index.shtml",
     "license": "Unknown",
-    "url": "https://webcdn.m.qq.com/spcmgr/download/QQ9.9.37.54395_guanjia_x64.exe#/dl.7z",
-    "hash": "532c5621a2635313cf9512eb85267d1e884a817ff12f51e619c7ed7e40919552",
+    "url": "https://webcdn.m.qq.com/spcmgr/download/QQ9.9.38.55173_guanjia_x64.exe#/dl.7z",
+    "hash": "f47ec8222571a677124e32635f3a49fe4ba90d966b26449eca6e3800c2601ce0",
     "shortcuts": [
         [
             "QQ.exe",
