@@ -1,0 +1,37 @@
+{
+    "version": "18.0.10",
+    "description": "数据库: Navicat",
+    "homepage": "https://navicat.com.cn",
+    "license": "Unknown",
+    "url": "https://dn.navicat.com/download/navicat18_premium_lite_cs_x64.exe",
+    "hash": "d868791a223161667a4b4ece10ed40823798923955dbaee06b077325cd282b14",
+    "innosetup": true,
+    "shortcuts": [
+        [
+            "navicat.exe",
+            "Navicat"
+        ]
+    ],
+    "checkver": {
+        "url": "https://www.apple.com/library/test/success.html",
+        "script": [
+            "curl.exe --insecure -s 'https://www.navicat.com/en/products/navicat-premium-release-note'",
+            "",
+            "# post_install: [",
+            "#      $scriptdir = \"$bucketsdir\\$bucket\\scripts\\$app\"",
+            "#      cmd /c \"$scriptdir\\crack.bat\"",
+            "#      Copy-Item -Path \"$scriptdir\\winmm.dll\" -Destination \"$dir\\winmm.dll\"",
+            "# ]",
+            "# checkver: {",
+            "#      re: Navicat Premium \\(Windows\\) version ([\\d\\.]+)",
+            "# }",
+            "# autoupdate: {",
+            "#      url: https://dn.navicat.com/download/navicat163_premium_cs_x64.exe",
+            "# }"
+        ],
+        "regex": "Navicat\\s+Premium\\s+\\(Windows\\)\\s+version\\s+([\\d.]+)"
+    },
+    "autoupdate": {
+        "url": "https://dn.navicat.com/download/navicat$majorVersion_premium_lite_cs_x64.exe"
+    }
+}
