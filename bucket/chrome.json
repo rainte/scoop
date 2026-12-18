@@ -1,15 +1,15 @@
 {
-    "version": "159.0.8154.108",
+    "version": "159.0.8154.113",
     "description": "浏览器: Chrome",
     "homepage": "https://google.com/chrome",
     "license": "Unknown",
     "notes": "AutoProxy: https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt",
     "url": [
-        "https://dl.google.com/release2/chrome/la4lhznkcwaq2yxveqpoogwlhq_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe#/dl.7z",
+        "https://dl.google.com/release2/chrome/heozedttcijaqlsmbnaqw5ksja_159.0.8154.113/159.0.8154.113_chrome_installer_uncompressed.exe#/dl.7z",
         "https://github.com/rainte/scoop/releases/download/CRX-latest/CRX.zip"
     ],
     "hash": [
-        "a011ce4370212db14f148a265ee1ac769f0cc5a528926218421a5b346f62cf76",
+        "4e16a0e8bc94b24c0218ddc69caf5cb1c053026f4d4249a242e65dc3e965137c",
         "f177ae32ced2f6780782f00a1da6c0607bf815c6e8e3b9e67d5ca0568a218853"
     ],
     "persist": [
