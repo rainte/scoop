@@ -1,0 +1,31 @@
+{
+    "version": "1.14.11",
+    "description": "代理: Singbox",
+    "homepage": "https://github.com/SagerNet/sing-box",
+    "license": "Unknown",
+    "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.11/sing-box-1.14.11-windows-amd64.zip",
+    "hash": "8cccfc8e6c8f1fe5c52095f62140b86c0b507a94b94010db4281b7dec7c27405",
+    "shortcuts": [
+        [
+            "run.ps1",
+            "Singbox"
+        ]
+    ],
+    "extract_dir": "sing-box-1.14.11-windows-amd64",
+    "pre_install": [
+        "Copy-Item -Path \"$bucketsdir\\$bucket\\scripts\\$app\\run.ps1\" -Destination \"$dir\\run.ps1\"",
+        "Copy-Item -Path \"$bucketsdir\\$bucket\\scripts\\$app\\mixed.json\" -Destination \"$dir\\mixed.json\""
+    ],
+    "post_install": [
+        "schtasks /Create /TN \"SingBoxMixed\" /TR \"'$dir\\sing-box.exe' run -c mixed.json\" /SC ONSTART /RU SYSTEM /RL HIGHEST /F",
+        "schtasks /Create /TN \"SingBoxTun\" /TR \"'$dir\\sing-box.exe' run -c tun.json\" /SC ONSTART /RU SYSTEM /RL HIGHEST /F"
+    ],
+    "uninstaller": {
+        "script": "Get-ScheduledTask -TaskName \"SingBox*\" -ErrorAction SilentlyContinue | Unregister-ScheduledTask -Confirm:$false"
+    },
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/SagerNet/sing-box/releases/download/v$version/sing-box-$version-windows-amd64.zip",
+        "extract_dir": "sing-box-$version-windows-amd64"
+    }
+}
