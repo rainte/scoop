@@ -1,10 +1,10 @@
 {
-    "version": "4.2.2.13",
+    "version": "4.2.2.16",
     "description": "聊天: WeChat",
     "homepage": "https://pc.weixin.qq.com",
     "license": "Unknown",
-    "url": "https://webcdn.m.qq.com/spcmgr/download/WeChatWin_4.2.2.13.exe#/dl.7z",
-    "hash": "b844de4f3a13c3bca14b5946fac657c91cc4a2bfaa7f61fa227cfd9e28bb58e3",
+    "url": "https://webcdn.m.qq.com/spcmgr/download/WeChatWin_4.2.2.16.exe#/dl.7z",
+    "hash": "6712eddbd45b1f6bec94990f3ffb462643bc7401515e92fbdef7b8c7984c1b00",
     "persist": "WeChat Files",
     "shortcuts": [
         [
